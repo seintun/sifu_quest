@@ -3,3 +3,8 @@
 memory/*.md
 !memory/README.md
 .vercel
+
+# env files
+.env
+.env.local
+.env*.local
